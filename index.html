@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiyora ✨</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav><a class="brand" href="#top">Tiyora</a><a href="#products">Shop</a><a href="#finder">Gift finder</a><a href="#message">Message</a><a href="#order">Order</a><a href="#contact">Contact</a></nav>
+  <header id="top">
+    <div>
+      <h1>Gifts made by hand, made for them</h1>
+      <p>Bouquets, frames, jewelry and hampers, customized your way.</p>
+      <a class="btn" href="#order">Design your gift</a>
+      <a class="btn alt" href="#finder">Help me choose</a>
+    </div>
+    <div class="gift" aria-hidden="true">🎁</div>
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to <b>Tiyora</b> ✨, your one-stop destination for elegant, handcrafted and customizable gifts. 
+      We believe every gift carries an aura of love and joy, so we create unique products that reflect 
+      thoughtfulness and elegance. From personalized frames to handmade jewelry, every piece is crafted 
+      with care to make your moments extra special.  
+      <br><br>
+      Our mission is to spread love, creativity, and warmth through gifts that last a lifetime 💝. 
+      Whether it’s a birthday, anniversary, or just a small token of appreciation, 
+      Tiyora adds a touch of beauty and meaning to every celebration.
+    </p>
+  </section>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <button type="button" class="card" data-id="bouquets"><span aria-hidden="true">💐</span><b>Bouquets</b>Fresh & artificial bouquets with pearls, chocolates & lights.</button>
+      <button type="button" class="card" data-id="frames"><span aria-hidden="true">🖼️</span><b>Photo Frames</b>Available in sizes (Mini, A4, A3, A2, A1, A0). Customizable with names & themes.</button>
+      <button type="button" class="card" data-id="jewelry"><span aria-hidden="true">📿</span><b>Jewelry</b>Bracelets, chains & silk thread jewelry – crafted with elegance.</button>
+      <button type="button" class="card" data-id="crafts"><span aria-hidden="true">✂️</span><b>Stationery & Crafts</b>Bookmarks, keychains, greeting cards, origami, resin crafts.</button>
+      <button type="button" class="card" data-id="hampers"><span aria-hidden="true">🧺</span><b>Hampers</b>Mini hampers, return gifts & special curated gift sets.</button>
+    </div>
+    <div id="recs" class="out" aria-live="polite"></div>
+  </section>
+
+  <section id="finder">
+    <h2>AI Gift Finder</h2>
+    <form id="finderForm">
+      <label>Who is it for?<input name="recipient" maxlength="60" required></label>
+      <label>Occasion<input name="occasion" maxlength="60" required></label>
+      <label>Budget<input name="budget" maxlength="60" ></label>
+      <label>What do they like?<input name="interests" maxlength="60" ></label>
+      <button class="btn">Find gifts</button>
+    </form>
+    <div id="picks" class="out" aria-live="polite"></div>
+  </section>
+
+  <section id="message">
+    <h2>Gift Message Generator</h2>
+    <form id="msgForm">
+      <label>Recipient<input name="recipient" maxlength="60" required></label>
+      <label>Occasion<input name="occasion" maxlength="60" required></label>
+      <label>Tone<select name="tone"><option>Warm</option><option>Funny</option><option>Romantic</option><option>Formal</option></select></label>
+      <label>Language<select name="language"><option>English</option><option>Tamil</option><option>Tanglish</option></select></label>
+      <button class="btn">Write message</button>
+    </form>
+    <div id="msg" class="out" aria-live="polite"></div>
+  </section>
+
+  <section id="order">
+    <h2>Customize &amp; Order</h2>
+    <form id="orderForm">
+      <label>Your name<input name="name" maxlength="60" required></label>
+      <label>Phone<input name="phone" type="tel" required pattern="\+?[0-9 ]{10,15}"></label>
+      <label>Product<select name="product"><option>Bouquet</option><option>Photo Frame</option><option>Jewelry</option><option>Stationery &amp; Crafts</option><option>Hamper</option></select></label>
+      <label>Customization details<textarea name="details" rows="4" maxlength="500" required></textarea></label>
+      <label>Date needed<input name="date" type="date" required></label>
+      <label>Reference photo (optional)<input id="photo" type="file" accept="image/*"></label>
+      <img id="preview" alt="Your reference photo" hidden>
+      <button class="btn">Order on WhatsApp</button>
+    </form>
+    <div id="status" class="out" aria-live="polite"></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>
+      📩 Email: <a href="mailto:thanishka.v27@gmail.com">thanishka.v27@gmail.com</a><br>
+      📱 Phone: <a href="tel:+917010363633">+91 70103 63633</a><br>
+      📸 Instagram: <a href="https://www.instagram.com/_tiyora_" target="_blank">@_tiyora_</a>
+    </p>
+  </section>
+
+  <footer>
+    Thank you for visiting Tiyora ✨ | #HandmadeWithLove 💝
+  </footer>
+
+  <button id="open" class="btn" type="button">Ask Tiyora</button>
+  <div id="chat" role="dialog" aria-label="Tiyora chat" hidden>
+    <div id="log" aria-live="polite"></div>
+    <form id="chatForm"><input name="q" aria-label="Your question" maxlength="500" required><button class="btn">Send</button></form>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
